@@ -2,7 +2,7 @@
 (function() {
   var Receiver, alias_event, cache, document_end_event, document_start_event, mapping_end_event, mapping_start_event, scalar_event, sequence_end_event, sequence_start_event, stream_end_event, stream_start_event;
 
-  
+
 
   stream_start_event = function() {
     return {

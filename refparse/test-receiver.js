@@ -2,9 +2,9 @@
 (function() {
   var TestReceiver, event_map, style_map;
 
-  
 
-  
+
+
 
   event_map = {
     stream_start: '+STR',
