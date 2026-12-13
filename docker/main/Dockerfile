@@ -32,7 +32,4 @@ RUN apk add --no-cache github-cli git
 # Install anthropic Python package for LLM test naming and requests for OAuth
 RUN python3 -m pip install --no-cache-dir --break-system-packages anthropic requests
 
-# Install ys (YAMLScript) for JSON conversion
-RUN curl -Ls https://getys.org/ys | bash
-
 ENTRYPOINT ["play-sandbox"]
