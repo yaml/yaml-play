@@ -42,7 +42,7 @@ export function KeyboardShortcutsModal({ isOpen, onClose }: KeyboardShortcutsMod
             <span className="text-gray-600 dark:text-gray-300 self-center">Unfocus input pane / Close modal</span>
             <kbd className="bg-gray-100 dark:bg-gray-900 px-2 py-1 rounded text-gray-800 dark:text-gray-200 font-mono">I</kbd>
             <span className="text-gray-600 dark:text-gray-300 self-center">Focus input pane</span>
-            <kbd className="bg-gray-100 dark:bg-gray-900 px-2 py-1 rounded text-gray-800 dark:text-gray-200 font-mono">\\\</kbd>
+            <kbd className="bg-gray-100 dark:bg-gray-900 px-2 py-1 rounded text-gray-800 dark:text-gray-200 font-mono">Ctrl+L</kbd>
             <span className="text-gray-600 dark:text-gray-300 self-center">Clear input and focus</span>
             <kbd className="bg-gray-100 dark:bg-gray-900 px-2 py-1 rounded text-gray-800 dark:text-gray-200 font-mono">A</kbd>
             <span className="text-gray-600 dark:text-gray-300 self-center">Show all panes</span>

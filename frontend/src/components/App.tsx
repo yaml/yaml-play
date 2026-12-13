@@ -294,15 +294,11 @@ export default function App() {
           setTokenModalOpen(true);
         }
       }
-      // \\\ for clear input and focus
-      if (e.key === '\\' && !e.ctrlKey && !e.metaKey && !e.altKey) {
-        secretKeyRef.current += '\\';
-        if (secretKeyRef.current === '\\\\\\') {
-          e.preventDefault();
-          setYamlInput('');
-          inputPaneRef.current?.focus();
-          secretKeyRef.current = '';
-        }
+      // Ctrl+L to clear and focus the input pane
+      if (key === 'L' && e.ctrlKey && !e.metaKey && !e.altKey && !e.shiftKey) {
+        e.preventDefault();
+        setYamlInput('');
+        inputPaneRef.current?.focus();
       }
       // D for select Differing panes
       if (key === 'D' && !e.ctrlKey && !e.metaKey && !e.altKey) {
@@ -332,7 +328,7 @@ export default function App() {
           githubAuth.logout();
           secretKeyRef.current = '';
         }
-      } else if (e.key !== '\\' && key !== 'X') {
+      } else if (key !== 'X') {
         secretKeyRef.current = '';
       }
     };
